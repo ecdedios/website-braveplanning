@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { PhotoPlaceholder } from "@/components/PhotoPlaceholder";
 import { SignupForm } from "@/components/SignupForm";
@@ -64,10 +65,14 @@ export default function Home() {
               <SignupForm />
             </div>
           </div>
-          <PhotoPlaceholder
-            brief="Warm, candid shot of a real gathering: people laughing, food on the table"
-            tone="clay"
-            className="aspect-[4/5] w-full md:aspect-[5/6]"
+          <Image
+            src="/images/hero.jpg"
+            alt="A crowd gathered together in warm red light at a celebration in San Antonio"
+            width={1200}
+            height={1440}
+            preload
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="aspect-[4/5] w-full rounded-3xl object-cover md:aspect-[5/6]"
           />
         </section>
 
