@@ -5,7 +5,7 @@ import { SocialLinks } from "@/components/SocialLinks";
 
 const coming = [
   {
-    title: "Their life, their kind of party",
+    title: "Their kind of party",
     body: "Start with their stories, their favorite foods, their worst jokes. We'll help you turn what you already know into a gathering people talk about for years.",
     image: "/images/san_antonio_texas_celebration_of_life_card1.jpg",
     alt: "Friends raising their drinks together in a toast, laughing",
@@ -133,7 +133,7 @@ export default function Home() {
           <div>
             <p className="font-display text-xl font-black text-terracotta-deep">Brave X</p>
             <p className="mt-1 text-sm text-cocoa-soft">
-              &copy; Brave Planning LLC. San Antonio, Texas.
+              &copy; Brave Planning, LLC. San Antonio, Texas.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-6">
