@@ -85,8 +85,8 @@ export default function Home() {
               What&rsquo;s coming to San Antonio
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-cocoa-soft">
-              A planning companion for people who want to celebrate a life out loud, and
-              don&rsquo;t have time or energy to figure it all out alone.
+              A planning companion for anyone honoring a loved one with a real celebration,
+              without having to figure it out alone.
             </p>
 
             <ul className="mt-12 grid gap-8 md:grid-cols-3">
