@@ -1,0 +1,18 @@
+[Unit]
+Description=Brave Planning (Next.js)
+After=network.target
+
+[Service]
+User=bravex
+WorkingDirectory=/srv/bravex/app
+EnvironmentFile=/etc/bravex.env
+Environment=NODE_ENV=production PORT=3000 HOSTNAME=127.0.0.1
+ExecStart=/usr/bin/node node_modules/next/dist/bin/next start
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/bravex
+
+[Install]
+WantedBy=multi-user.target
