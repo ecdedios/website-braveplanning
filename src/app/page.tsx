@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { PhotoPlaceholder } from "@/components/PhotoPlaceholder";
 import { SignupForm } from "@/components/SignupForm";
 import { SocialLinks } from "@/components/SocialLinks";
 
@@ -8,20 +7,20 @@ const coming = [
   {
     title: "A plan that sounds like them",
     body: "Start with their stories, their favorite foods, their worst jokes. We'll help you turn what you already know into a gathering people talk about for years.",
-    photo: "Friends laughing around a long table, mid-story",
-    tone: "marigold" as const,
+    image: "/images/card1.jpg",
+    alt: "Friends raising their drinks together in a toast, laughing",
   },
   {
     title: "Clear steps, no guesswork",
     body: "You're doing this on a hard week. Brave X breaks it into small, doable steps so you always know what's next and what can wait.",
-    photo: "Hands passing plates of homemade food",
-    tone: "sand" as const,
+    image: "/images/card2.jpg",
+    alt: "A glowing neon sign reading Bar, Cocktails, Dreams, Disco, Party",
   },
   {
     title: "Rooted in San Antonio",
     body: "Local ideas, local flavors, local ways of coming together. We're starting here because this city knows how to throw a party with heart.",
-    photo: "A backyard gathering at golden hour, string lights, kids running",
-    tone: "clay" as const,
+    image: "/images/card3.jpg",
+    alt: "Diners gathered along the San Antonio River Walk at night, lights reflecting on the water",
   },
 ];
 
@@ -93,7 +92,14 @@ export default function Home() {
             <ul className="mt-12 grid gap-8 md:grid-cols-3">
               {coming.map((item) => (
                 <li key={item.title} className="flex flex-col gap-5">
-                  <PhotoPlaceholder brief={item.photo} tone={item.tone} className="aspect-[4/3] w-full" />
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    width={1000}
+                    height={750}
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    className="aspect-[4/3] w-full rounded-3xl object-cover"
+                  />
                   <h3 className="font-display text-2xl font-extrabold leading-snug">{item.title}</h3>
                   <p className="text-cocoa-soft">{item.body}</p>
                 </li>
