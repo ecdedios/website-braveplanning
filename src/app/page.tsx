@@ -12,7 +12,7 @@ const coming = [
   },
   {
     title: "Clear steps, no guesswork",
-    body: "You're doing this on a hard week. Brave Planning breaks it into small, doable steps so you always know what's next and what can wait.",
+    body: "You're doing this on a hard week. Brave X breaks it into small, doable steps so you always know what's next and what can wait.",
     photo: "Hands passing plates of homemade food",
     tone: "sand" as const,
   },
@@ -37,7 +37,7 @@ export default function Home() {
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-6 sm:px-8">
         {/* Text wordmark placeholder until a logo file is supplied. */}
         <Link href="/" className="font-display text-2xl font-black tracking-tight text-terracotta-deep">
-          Brave Planning
+          Brave X
         </Link>
         <a
           href="#signup"
@@ -104,7 +104,7 @@ export default function Home() {
               id="cta-heading"
               className="font-display max-w-3xl text-4xl font-black leading-tight tracking-tight text-cream sm:text-5xl"
             >
-              Be the first to plan a real celebration
+              Be the first to plan a real celebration of life
             </h2>
             <p className="mt-4 max-w-xl text-lg text-cream/95">
               Leave your email and we&rsquo;ll send one note the day we open the doors in San Antonio.
@@ -120,9 +120,9 @@ export default function Home() {
       <footer className="bg-cream">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-5 py-10 sm:px-8 md:flex-row md:items-center md:justify-between">
           <div>
-            <p className="font-display text-xl font-black text-terracotta-deep">Brave Planning</p>
+            <p className="font-display text-xl font-black text-terracotta-deep">Brave X</p>
             <p className="mt-1 text-sm text-cocoa-soft">
-              &copy; Brave Planning. San Antonio, Texas.
+              &copy; Brave Planning LLC. San Antonio, Texas.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-6">

@@ -4,7 +4,7 @@ import { CONTACT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "What Brave Planning collects when you join the list, why, and how to have it removed.",
+  description: "What Brave X collects when you join the list, why, and how to have it removed.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -15,7 +15,7 @@ export default function PrivacyPage() {
     <>
       <header className="mx-auto flex w-full max-w-3xl items-center justify-between px-5 py-6 sm:px-8">
         <Link href="/" className="font-display text-2xl font-black tracking-tight text-terracotta-deep">
-          Brave Planning
+          Brave X
         </Link>
       </header>
 
@@ -45,7 +45,7 @@ export default function PrivacyPage() {
 
         <h2 className={h2}>Why we collect it</h2>
         <p className="mt-3">
-          One reason: to send you a note when Brave Planning opens in San Antonio. We won&rsquo;t sell your email,
+          One reason: to send you a note when Brave X opens in San Antonio. We won&rsquo;t sell your email,
           rent it, or share it for anyone else&rsquo;s marketing.
         </p>
 
@@ -90,7 +90,7 @@ export default function PrivacyPage() {
 
         <p className="mt-12">
           <Link href="/" className="font-semibold underline underline-offset-4 hover:text-terracotta-deep">
-            &larr; Back to Brave Planning
+            &larr; Back to Brave X
           </Link>
         </p>
       </main>

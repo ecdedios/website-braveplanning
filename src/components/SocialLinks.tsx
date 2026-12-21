@@ -14,7 +14,7 @@ export function SocialLinks() {
             href={l.url}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Brave Planning on ${l.name}`}
+            aria-label={`Brave X on ${l.name}`}
             className="flex size-11 items-center justify-center rounded-full border-2 border-cocoa text-cocoa transition hover:bg-marigold"
           >
             <svg viewBox="0 0 24 24" className="size-5" fill="currentColor" aria-hidden="true">

@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Brave Planning: A real party for a real life.";
+export const alt = "Brave X: A real party for a real life.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -19,7 +19,7 @@ export default function OpengraphImage() {
           color: "#fbf4e8",
         }}
       >
-        <div style={{ fontSize: 40, fontWeight: 800, display: "flex" }}>Brave Planning</div>
+        <div style={{ fontSize: 40, fontWeight: 800, display: "flex" }}>Brave X</div>
         <div style={{ fontSize: 108, fontWeight: 900, lineHeight: 1.05, display: "flex" }}>
           A real party for a real life.
         </div>
