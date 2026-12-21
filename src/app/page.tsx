@@ -5,7 +5,7 @@ import { SocialLinks } from "@/components/SocialLinks";
 
 const coming = [
   {
-    title: "A plan that sounds like them",
+    title: "Their life, their kind of party",
     body: "Start with their stories, their favorite foods, their worst jokes. We'll help you turn what you already know into a gathering people talk about for years.",
     image: "/images/san_antonio_texas_celebration_of_life_card1.jpg",
     alt: "Friends raising their drinks together in a toast, laughing",
