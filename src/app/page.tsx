@@ -7,19 +7,19 @@ const coming = [
   {
     title: "A plan that sounds like them",
     body: "Start with their stories, their favorite foods, their worst jokes. We'll help you turn what you already know into a gathering people talk about for years.",
-    image: "/images/card1.jpg",
+    image: "/images/san_antonio_texas_celebration_of_life_card1.jpg",
     alt: "Friends raising their drinks together in a toast, laughing",
   },
   {
     title: "Clear steps, no guesswork",
     body: "You're doing this on a hard week. Brave X breaks it into small, doable steps so you always know what's next and what can wait.",
-    image: "/images/card2.jpg",
+    image: "/images/san_antonio_texas_celebration_of_life_card2.jpg",
     alt: "A glowing neon sign reading Bar, Cocktails, Dreams, Disco, Party",
   },
   {
     title: "Rooted in San Antonio",
     body: "Local ideas, local flavors, local ways of coming together. We're starting here because this city knows how to throw a party with heart.",
-    image: "/images/card3.jpg",
+    image: "/images/san_antonio_texas_celebration_of_life_card3.jpg",
     alt: "Diners gathered along the San Antonio River Walk at night, lights reflecting on the water",
   },
 ];
@@ -65,7 +65,7 @@ export default function Home() {
             </div>
           </div>
           <Image
-            src="/images/hero.jpg"
+            src="/images/san_antonio_texas_celebration_of_life_hero.jpg"
             alt="A crowd gathered together in warm red light at a celebration in San Antonio"
             width={1200}
             height={1440}
